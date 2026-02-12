@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debugging Challenge</title> <!-- Added a title (good HTML practice) -->
+</head>
+<body>
+
+    <h1>Debugging Challenge</h1>
+
+    <script>
+        // This code was broken. Below are the fixes explained clearly.
+
+        let i = 5;
+        let j = 10;
+        let k = 25;
+
+        // FIX 1: "Joe" must be inside quotes because it is a string.
+        // Without quotes, JavaScript thinks Joe is a variable and causes an error.
+        let l = "Joe";
+
+        const arr = [3, 5, 7];
+
+        if (i < j) {
+            console.log("i is less than j");
+        } 
+        // This condition is valid syntax.
+        else if (j > k) {
+            console.log("j is greater than k");
+        } 
+        else {
+            // FIX 2: Added missing closing quotation mark.
+            // Wrong version looked like: console.log("j);
+            console.log("j");
+        }
+
+        // FIX 3: Use arr.length instead of a fixed number like 3.
+        // This prevents errors if the array size changes.
+        for (let i = 0; i < arr.length; i++) {
+            console.log(arr[i]);
+        }
+
+    </script>
+
+</body>
+</html>
